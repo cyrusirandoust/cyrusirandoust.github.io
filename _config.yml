@@ -16,10 +16,10 @@ timezone:
 
 title: Cyrus Irandoust # the main title
 
-tagline: UKI Microsoft Practice Security Lead @ IBM. # it will display as the sub-title
+tagline: Dual Microsoft Security MVP (Intune & Entra) | Executive CISO Advisor @ IBM. # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
-  Microsoft Security, Microsoft Intune, Microsoft Defender XDR, Microsoft Sentinel, Microsoft Azure, Cybersecurity, IBM or IT in general.
+  Microsoft Security MVP, Microsoft Intune, Microsoft Entra, Microsoft Defender XDR, Microsoft Sentinel, Microsoft Azure, Cybersecurity, IBM or IT in general.
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.
