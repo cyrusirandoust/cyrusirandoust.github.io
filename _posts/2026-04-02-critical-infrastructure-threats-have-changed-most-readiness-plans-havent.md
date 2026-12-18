@@ -1,8 +1,8 @@
 ---
 title: "Critical infrastructure threats have changed. Most readiness plans haven’t"
 date: 2026-04-02 09:00:00 +0100
-categories: [Security, Defender]
-tags: [Defender,Defender-XDR,Security-Exposure-Management,High-Value-Assets,Sentinel]
+categories: [Security Operations]
+tags: [Defender-XDR, Entra, Sentinel, KQL, Critical-Infrastructure, High-Value-Assets, Security-Exposure-Management]
 image:
   path: /assets/img/20260402/featured.jpg
   alt: Critical infrastructure threats have changed. Most readiness plans haven’t

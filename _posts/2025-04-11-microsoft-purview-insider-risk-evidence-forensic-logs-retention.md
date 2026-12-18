@@ -1,8 +1,8 @@
 ---
 title: "Retaining and Preserving Microsoft 365 and Purview Forensic Logs and Insider Risk Evidence"
 date: 2025-04-11 15:30:00 +0100
-categories: [Microsoft, Purview] 
-tags: [microsoft,purview,forensic,audit]
+categories: [Data Security & Compliance]
+tags: [Purview, Microsoft-365, Sentinel, Insider-Risk, Forensics, Audit]
 image:
   path: /assets/img/20250411/M365_Forensic_Retention_CyrusAcademy.png
   alt: Retaining and Preserving Microsoft 365 and Purview Forensic Logs and Insider Risk Evidence

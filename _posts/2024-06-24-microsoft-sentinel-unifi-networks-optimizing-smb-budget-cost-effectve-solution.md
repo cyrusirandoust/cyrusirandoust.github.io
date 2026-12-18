@@ -1,8 +1,8 @@
 ---
 title: "How Microsoft Sentinel and Unifi Networks Deliver Cost-Effective Solutions for SMBs [PoC]"
 date: 2024-06-24 00:31:00 +0100
-categories: [Microsoft, Security] 
-tags: [microsoft, sentinel,xdr,unifi,network,siem,cybersecurity, finops]
+categories: [Security Operations]
+tags: [Sentinel, Defender-XDR, UniFi, Network, SIEM, FinOps]
 ---
 
 # This is why SMBs should activate Microsoft Sentinel

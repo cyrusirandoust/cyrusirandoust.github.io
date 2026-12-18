@@ -1,8 +1,8 @@
 ---
 title: "Microsoft Intune Suite and Security Copilot integrated in Microsoft E3 and E5"
 date: 2025-12-05 09:00:00 +0100
-categories: [Microsoft, Intune, Copilot] 
-tags: [microsoft,Intune,Copilot]
+categories: [Strategy & Leadership]
+tags: [Microsoft-365, Licensing, Intune, Copilot]
 image:
   path: /assets/img/20251205/Intune-Suite-in-E3-and-E5-CyrusIrandoust.png
   alt: Microsoft Intune Suite and Security Copilot integrated in Microsoft E3 and E5

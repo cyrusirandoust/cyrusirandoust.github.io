@@ -1,8 +1,8 @@
 ---
 title: "Migrating Windows 10 to Windows 11 with Microsoft Intune"
 date: 2025-08-01 11:30:00 +0100
-categories: [Microsoft, Intune] 
-tags: [microsoft,Intune]
+categories: [Endpoint Management]
+tags: [Intune, Windows, Windows-Autopatch]
 image:
   path: /assets/img/20250801/migrate-to-windows-11-large.png
   alt: Migrating Windows 10 to Windows 11 with Microsoft Intune

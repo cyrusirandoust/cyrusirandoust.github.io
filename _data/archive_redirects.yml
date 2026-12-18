@@ -1,0 +1,20 @@
+/categories/copilot/: /tags/copilot/
+/categories/defender/: /tags/defender-xdr/
+/categories/entra/: /tags/entra/
+/categories/entra-defender-sentinel-copilot/: /tags/sharepoint/
+/categories/grc/: /categories/data-security-compliance/
+/categories/intune/: /tags/intune/
+/categories/management/: /categories/endpoint-management/
+/categories/microsoft/: /categories/
+/categories/purview/: /tags/purview/
+/categories/security/: /categories/
+
+/tags/cybersecurity/: /categories/
+/tags/defender/: /tags/defender-xdr/
+/tags/forensic/: /tags/forensics/
+/tags/gsa/: /tags/global-secure-access/
+/tags/microsoft/: /tags/
+/tags/microsoft-entra/: /tags/entra/
+/tags/microsoft-purview/: /tags/purview/
+/tags/microsoft-sentinel/: /tags/sentinel/
+/tags/xdr/: /tags/defender-xdr/

@@ -1,8 +1,8 @@
 ---
 title: "Intune and Defender: Useful, Messy, and Still Worth Using"
 date: 2026-03-31 09:00:00 +0100
-categories: [Management, Intune]
-tags: [Intune,Defender-for-Endpoint,Defender-Vulnerability-Management,Endpoint-Security,Microsoft-Edge,Windows]
+categories: [Endpoint Management]
+tags: [Intune, Defender-for-Endpoint, Defender-Vulnerability-Management, Endpoint-Security, Microsoft-Edge, Windows, KQL]
 image:
   path: /assets/img/20260331/endpoint-security-overview-2.png
   alt: Intune and Defender - Useful, Messy, and Still Worth Using

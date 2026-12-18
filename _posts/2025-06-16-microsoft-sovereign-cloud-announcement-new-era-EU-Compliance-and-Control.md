@@ -1,8 +1,8 @@
 ---
 title: "Microsoft Sovereign Cloud Announcement: A New Era for EU Compliance and Control"
 date: 2025-06-16 22:30:00 +0100
-categories: [Microsoft, GRC] 
-tags: [microsoft,GRC]
+categories: [Data Security & Compliance]
+tags: [Sovereign-Cloud, Microsoft-365, Data-Sovereignty, GRC]
 image:
   path: /assets/img/20250616/M365_Sovereign_Cloud.png
   alt: Microsoft Sovereign Cloud Announcement A New Era for EU Compliance and Control

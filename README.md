@@ -45,6 +45,17 @@ $ bundle
 
 Please see the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy#documentation).
 
+Choose one category from [domains.yml](./_data/domains.yml) for the problem the article solves. Use tags for the technologies involved, matching the spelling and case of existing tags. For example:
+
+```yaml
+categories: [Security Operations]
+tags: [Defender-XDR, Entra, Sentinel, KQL]
+```
+
+The domain list controls the order, topics and descriptions on the Categories pages. A domain stays visible even before its first post.
+
+When retiring a category or tag, point its old URL to the closest current archive in [archive_redirects.yml](./_data/archive_redirects.yml).
+
 Use `kql` or `kusto` as the language on a fenced code block. The [KQL lexer](./_plugins/kql.rb) runs during the Jekyll build. Close the block with three backticks alone.
 
 The sidebar badge, banner, and Microsoft icon all use the `Microsoft MVP` URL in [contact.yml](./_data/contact.yml).

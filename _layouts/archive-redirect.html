@@ -1,0 +1,13 @@
+---
+---
+{% assign target = page.target | relative_url | escape %}
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <title>Archive moved</title>
+    <link rel="canonical" href="{{ target }}">
+    <meta http-equiv="refresh" content="0; url={{ target }}">
+  </head>
+  <body><a href="{{ target }}">Continue to the new archive</a></body>
+</html>

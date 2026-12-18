@@ -1,8 +1,8 @@
 ---
 title: "A Nuclear weapons story: Making SharePoint Zero-Day-Tolerant with Microsoft Entra, Microsoft Sentinel, & Security Copilot"
 date: 2025-08-08 16:45:00 +0100
-categories: [Security, Entra-Defender-Sentinel-Copilot] 
-tags: [Entra,Defender,Sentinel,Copilot]
+categories: [Threat Protection]
+tags: [SharePoint, Entra, Defender-XDR, Sentinel, Copilot, KQL]
 image:
   path: /assets/img/20250808/A_Nuclear_weapons_story_SharePoint.png
   alt: MA Nuclear weapons story - Making SharePoint Zero-Day-Tolerant with Microsoft Entra, Microsoft Sentinel, & Security Copilot

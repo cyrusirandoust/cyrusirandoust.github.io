@@ -1,0 +1,31 @@
+Endpoint Management:
+  topics: Intune, Windows, Autopilot, EUC
+  description: How to enrol, update and manage devices without getting in the way of the people who use them.
+
+Identity & Access:
+  topics: Entra, Conditional Access, PIM
+  description: Who should have access, from which devices, and for how long? These articles cover sign-in policies, privileged access and troubleshooting.
+
+Threat Protection:
+  topics: Defender XDR, endpoint protection
+  description: How to reduce exposure, harden critical systems and stop attacks from spreading across devices, identities and applications.
+
+Security Operations:
+  topics: Sentinel, KQL, hunting, incident response
+  description: How to turn logs into useful detections, investigate suspicious behaviour and decide when to respond.
+
+Data Security & Compliance:
+  topics: Purview, DLP, governance, GRC
+  description: How to protect sensitive information, preserve evidence and meet regulatory requirements across the data lifecycle.
+
+Cloud & Infrastructure:
+  topics: Azure, networking, cloud architecture
+  description: Practical design choices for connecting and securing cloud and hybrid systems, with a close look at cost and complexity.
+
+AI & Automation:
+  topics: Copilot, agents, scripting, automation
+  description: Where AI and scripts can save teams time, what risks they introduce and which decisions still need a human.
+
+Strategy & Leadership:
+  topics: CISO perspectives, architecture, industry analysis
+  description: How security leaders weigh business risk, set priorities and decide which capabilities are worth investing in.

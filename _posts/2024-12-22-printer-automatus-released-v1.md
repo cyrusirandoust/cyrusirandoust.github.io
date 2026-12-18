@@ -1,8 +1,8 @@
 ---
 title: "Printer Automatus: The Ultimate Printer Management Script"
 date: 2024-12-22 23:10:00 +0100
-categories: [Microsoft, Intune] 
-tags: [microsoft,intune,automation]
+categories: [AI & Automation]
+tags: [PowerShell, Intune, Automation, Printer-Management]
 image:
   path: /assets/img/20241223/Printer_Automatus.webp
   alt: Printer Automatus - The Ultimate Printer Management Script

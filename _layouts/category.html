@@ -1,0 +1,28 @@
+---
+layout: page
+---
+
+{% assign domain = site.data.domains[page.title] %}
+<h1>{{ page.title | escape }}</h1>
+<p>{{ domain.description | escape }}</p>
+
+{% if page.posts.size > 0 %}
+  {% assign years = page.posts | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+  <div class="domain-timeline">
+    {% for year in years %}
+      <h2>{{ year.name }}</h2>
+      <ol class="list-unstyled">
+        {% for post in year.items %}
+          <li>
+            <time class="text-muted" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b' }}</time>
+            <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          </li>
+        {% endfor %}
+      </ol>
+    {% endfor %}
+  </div>
+{% else %}
+  <p class="text-muted">No articles in this category yet.</p>
+{% endif %}
+
+<a href="{{ '/categories/' | relative_url }}">All categories</a>

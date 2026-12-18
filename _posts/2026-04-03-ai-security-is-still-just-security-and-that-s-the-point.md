@@ -1,8 +1,8 @@
 ---
 title: "AI security is still just security, and that's the point"
 date: 2026-04-03 09:00:00 +0100
-categories: [Security, Defender]
-tags: [Defender,Defender-XDR,Microsoft-Entra,Microsoft-Purview,Microsoft-Sentinel,AI-Security,Copilot]
+categories: [AI & Automation]
+tags: [AI-Security, Copilot, Defender-XDR, Entra, Purview, Sentinel, KQL]
 image:
   path: /assets/img/20260402/Practical-CISO-advice.jpg
   alt: AI security is still just security, and that's the point

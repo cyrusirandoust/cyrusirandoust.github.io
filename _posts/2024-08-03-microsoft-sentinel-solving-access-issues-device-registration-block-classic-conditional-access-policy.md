@@ -1,8 +1,8 @@
 ---
 title: "Solving Access Issues in Microsoft Sentinel: Device registration block"
 date: 2024-08-03 16:30:00 +0100
-categories: [Microsoft, Security] 
-tags: [microsoft,sentinel,xdr,siem,cybersecurity,iam]
+categories: [Identity & Access]
+tags: [Entra, Conditional-Access, Device-Registration, Sentinel, Defender-XDR, SIEM, IAM]
 image:
   path: /assets/img/20240803/Microsoft_Sentinel_DataConnector_Sign-in_error1.png
   alt: Solving Access Issues in Microsoft Sentinel - Device registration block

@@ -9,6 +9,7 @@
 
 @use 'main{% if jekyll.environment == "production" %}.bundle{% endif %}';
 @use 'code';
+@use 'domains';
 
 .mvp-badge,
 .mvp-banner {

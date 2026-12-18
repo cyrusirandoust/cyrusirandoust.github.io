@@ -1,0 +1,52 @@
+#domain-index {
+  width: 100%;
+
+  th,
+  td {
+    padding: 0.75rem clamp(0.5rem, 2vw, 1rem);
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  th:first-child {
+    width: 42%;
+  }
+}
+
+.domain-timeline {
+  h2 {
+    margin-block: 1.75rem 0.75rem;
+    font-size: 1.4rem;
+  }
+
+  ol {
+    margin-left: 0.4rem;
+    border-left: 2px solid var(--timeline-color);
+  }
+
+  li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 4.5rem 1fr;
+    align-items: baseline;
+    padding: 0.65rem 0 0.65rem 1.25rem;
+    line-height: 1.5;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 1.4rem;
+      left: -1px;
+      transform: translate(-50%, -50%);
+      width: 0.65rem;
+      height: 0.65rem;
+      border-radius: 50%;
+      background: var(--timeline-node-bg);
+    }
+  }
+
+  time {
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+  }
+}
