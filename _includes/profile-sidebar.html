@@ -1,0 +1,3 @@
+{% capture sidebar %}{% include sidebar.html lang=lang %}{% endcapture %}
+{% capture profile_end %}{% include mvp-link.html badge=true %}</header>{% endcapture %}
+{{ sidebar | replace_first: '</header>', profile_end }}

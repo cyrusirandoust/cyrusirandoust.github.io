@@ -200,7 +200,7 @@ files
 | project TimeGenerated=files.TimeGenerated, Computer, TargetFilename,
 
 SuspiciousChild=proc.Image, ProcCmd=proc.CommandLine
-```kql
+```
 
 ### 5\. Sentinel (Windows Security logs): IIS worker spawning shells (no Sysmon)
 

@@ -1,0 +1,67 @@
+#main-wrapper {
+  --highlight-bg-color: light-dark(#f5f7fc, #111827);
+  --language-border-color: light-dark(#dce3ef, #303d54);
+  --highlight-lineno-color: light-dark(#59677f, #91a1bb);
+  --code-header-text-color: var(--highlight-lineno-color);
+  --code-header-icon-color: var(--highlight-lineno-color);
+  --highlighter-rouge-color: light-dark(#6036a7, #c7b6ff);
+
+  code,
+  pre {
+    font-family: 'JetBrains Mono', Consolas, monospace;
+    font-variant-ligatures: none;
+  }
+
+  .code-header span:is([data-label-text='Kusto'], [data-label-text='Kql'])::after {
+    content: 'KQL';
+  }
+
+  .highlight {
+    &,
+    .w {
+      background-color: var(--highlight-bg-color);
+      color: light-dark(#23324b, #e1e8f5);
+    }
+
+    pre {
+      font-size: 0.875rem;
+      line-height: 1.7;
+      tab-size: 4;
+    }
+
+    code, .p, .pi {
+      color: inherit;
+    }
+
+    .err {
+      background: none;
+      color: light-dark(#af1a37, #ff9ba9);
+    }
+
+    .k, .kd, .kn, .kp, .kr, .kt, .kv, .ow, .nt {
+      color: light-dark(#7134b6, #c4a7ff);
+      font-weight: 600;
+    }
+
+    .nf, .fm, .nb, .nc, .bp {
+      color: light-dark(#00677a, #67e8f9);
+      font-weight: 600;
+    }
+
+    .nv, .vi, .vg, .vc, .vm, .na, .nn, .nl, .no {
+      color: light-dark(#1354b3, #93c5fd);
+    }
+
+    .s, .s1, .s2, .sb, .sc, .sd, .sh, .si, .sx, .sr, .ss, .se {
+      color: light-dark(#ad2259, #f9a8d4);
+    }
+
+    .m, .mi, .mf, .mh, .mo, .mb, .il, .kc, .o {
+      color: light-dark(#a43718, #ff9c86);
+    }
+
+    .c, .ch, .cd, .cm, .cp, .cpf, .c1, .cs {
+      color: var(--highlight-lineno-color);
+    }
+  }
+}

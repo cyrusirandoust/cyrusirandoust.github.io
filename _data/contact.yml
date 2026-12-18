@@ -15,8 +15,13 @@
   icon: "fab fa-microsoft"
   url: "https://mvp.microsoft.com/en-US/MVP/profile/dc9c9a4a-04df-434a-b454-b0417870c8be"
 
-- type: twitter
-  icon: "fa-brands fa-x-twitter"
+- type: TikTok
+  icon: "fab fa-tiktok"
+  url: "https://www.tiktok.com/@cyrus.academy"
+
+- type: Instagram
+  icon: "fab fa-instagram"
+  url: "https://www.instagram.com/cyrus.academy_"
 
 # - type: email
 #   icon: "fas fa-envelope"

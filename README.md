@@ -45,6 +45,10 @@ $ bundle
 
 Please see the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy#documentation).
 
+Use `kql` or `kusto` as the language on a fenced code block. The [KQL lexer](./_plugins/kql.rb) runs during the Jekyll build. Close the block with three backticks alone.
+
+The sidebar badge, banner, and Microsoft icon all use the `Microsoft MVP` URL in [contact.yml](./_data/contact.yml).
+
 ## Contributing
 
 The contents of this repository are automatically updated when new releases are made to the [main repository][chirpy].  

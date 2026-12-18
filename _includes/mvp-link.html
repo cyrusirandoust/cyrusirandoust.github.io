@@ -1,0 +1,18 @@
+{% assign mvp = site.data.contact | where: 'type', 'Microsoft MVP' | first %}
+{% if mvp.url %}
+  <a
+    class="{% if include.badge %}mvp-badge{% elsif page.layout == 'home' %}mvp-banner px-xl-1{% else %}mvp-banner px-1{% endif %}"
+    href="{{ mvp.url | escape }}"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="View my Microsoft MVP profile"
+  >
+    {% if include.badge %}
+      <img src="{{ '/assets/img/MVP_Digital_RGB_31_badge_full_color_blue.webp' | relative_url }}"
+           width="1440" height="540" alt="View {{ site.title | escape }}'s Microsoft MVP profile">
+    {% else %}
+      <img src="{{ '/assets/img/cyrus-academy-mvp.webp' | relative_url }}"
+           width="2592" height="432" alt="Cyrus Academy - View {{ site.title | escape }}'s Microsoft MVP profile">
+    {% endif %}
+  </a>
+{% endif %}

@@ -2,16 +2,3 @@
 layout: home
 # Index page
 ---
-
-{% assign mvp = site.data.contact | where: 'type', 'Microsoft MVP' | first %}
-{% if paginator.page == 1 and mvp.url %}
-  <a
-    class="mvp-banner d-block mt-4 px-xl-1"
-    href="{{ mvp.url | escape }}"
-    target="_blank"
-    rel="noopener noreferrer"
-    title="View my Microsoft MVP profile"
-  >
-    <img src="/assets/img/cyrus-academy-mvp.webp" width="2592" height="432" alt="Cyrus Academy - View Cyrus Irandoust's Microsoft MVP profile">
-  </a>
-{% endif %}
